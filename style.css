@@ -1,0 +1,150 @@
+/* univarsel controls */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+/* body section */
+body {
+  width:1187px;
+  background-color: rgb(63, 186, 186);
+  margin: 0 auto;
+}
+/* header section */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+
+  height: 60px;
+  width: 100%;
+  background-color: rgb(202, 202, 217);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 30px black;
+  margin-top: 10px;
+}
+.header-section .logo {
+  display: flex;
+  align-items: center;
+  margin: 10px;
+}
+.titel {
+  margin: 10px;
+  padding: 10px;
+}
+
+.header-section .logo .image {
+  width: 40px;
+  height: 40px;
+  align-items: center;
+}
+img {
+  height: 100%;
+  width: 100%;
+}
+
+/* navigation manu */
+.navigation-manu {
+}
+
+.nav-section {
+}
+
+.nav-section li {
+  list-style-type: none;
+  display: inline;
+  margin: 10px;
+}
+.nav-section li:hover {
+  background-color: rgb(2, 17, 17);
+  border-radius: 10px 1px;
+  padding: 8px;
+}
+
+.nav-section li a {
+  text-decoration: none;
+}
+
+/* airticle section  */
+.info {
+  display: flex;
+  background-color: rgb(244, 240, 236);
+  max-width: 1187px;
+  height: 50vh;
+  border-radius: 20px;
+  margin: 30px;
+  align-items: center;
+  justify-content: space-around;
+}
+.info:hover {
+  box-shadow: 10px 10px 10px black;
+}
+.my-info {
+  width: 400px;
+  height: 300px;
+  text-align: center;
+}
+.my-profile {
+  width: 300px;
+  height: 300px;
+  margin: 20px;
+  padding: 5px;
+  border: 10px solid black;
+  border-radius: 10px;
+}
+
+.my-profile:hover {
+  border-radius: 20px;
+  background-color: rgb(17, 36, 160);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+button {
+  padding: 10px 50px;
+  margin-top: 20px;
+  text-transform: uppercase;
+  font-size: 20px;
+}
+button:hover {
+  border-radius: 10px 20px;
+  background-color: rgb(1, 1, 20);
+  color: rgb(9, 16, 225);
+}
+
+/* my sarvice  */
+
+.my-all-sarvice {
+}
+/* .cards{background-color: aqua;
+height: 100vh;
+width: 600px;
+padding: 30px; } */
+.cards{display: flex;
+   flex-wrap: wrap;align-items: center;
+   justify-content: center;background-color: rgb(157, 197, 217); 
+   border-radius: 20px;
+  
+    
+}
+.card {width:300px;
+    border: 5px solid black;
+    padding: 30px;
+    background-color: rgb(121, 131, 241);
+    margin: 50px;
+  font-size: 10px;
+  text-align: center;
+  border-radius: 10px;
+}
+.card:hover{border-radius: 20px 50px; box-shadow: 10px 10px 10px black ;}
+.card img {
+  width: 100%;
+}
+
+.title-house{text-align: center; margin: 50px;}
+
+footer{background-color: rgb(218, 206, 206);}
